@@ -1,0 +1,7 @@
+#!/bin/sh
+set -eu
+here=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+# The encrypted engine is loaded from memfd, so its own $ORIGIN cannot find
+# the adjacent OpenCV libraries. Keep this path independent of the GUI's Qt.
+export LD_LIBRARY_PATH="$here/_internal/stslam/_libs"
+exec "$here/stslam-worker.real" "$@"

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- 静态标题只是首帧兜底：运行时由 src/i18n 按当前语言改写 -->
+    <title>Stouch Web Flow</title>
+    <link rel="icon" type="image/png" href="./logo.png" />
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        background: #0a0d13;
+        color-scheme: dark;
+      }
+      @keyframes boot-bar {
+        0% { transform: translateX(-100%); }
+        100% { transform: translateX(260%); }
+      }
+    </style>
+    <script type="module" crossorigin src="/assets/index-ChUXLFAR.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-i1SlPvQo.css">
+  </head>
+  <body>
+    <div id="app">
+      <!-- Immediate first-paint solid workstation splash. Vue replaces #app on mount. -->
+      <div
+        id="boot-splash"
+        style="position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#0a0d13;font-family:Inter,'Noto Sans SC',system-ui,-apple-system,sans-serif;color:#e8eef8;"
+      >
+        <div style="display:flex;align-items:center;justify-content:center;width:64px;height:64px;border:1px solid #222a38;background:#11151d;border-radius:2px;">
+          <img src="./logo.png" alt="" style="width:44px;height:44px;object-fit:contain;" />
+        </div>
+        <div style="text-align:center;">
+          <div style="font-size:15px;font-weight:600;letter-spacing:0.04em;color:#e8eef8;">Stouch Web Flow</div>
+          <div style="margin-top:4px;font-size:12px;color:#71819a;">Loading workstation…</div>
+        </div>
+        <div style="width:160px;height:2px;overflow:hidden;background:#1c2331;">
+          <div style="width:42%;height:100%;background:#35c2f5;animation:boot-bar 1.15s linear infinite;"></div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

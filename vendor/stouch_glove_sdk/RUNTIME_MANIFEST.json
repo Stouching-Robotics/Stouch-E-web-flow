@@ -1,0 +1,16 @@
+{
+  "files": 88,
+  "bytes": 6299262,
+  "layout": "offline-runtime",
+  "source": "stouch_glove_toolkit",
+  "mesh_faces": {
+    "left_faces": [
+      1538,
+      3
+    ],
+    "right_faces": [
+      1538,
+      3
+    ]
+  }
+}

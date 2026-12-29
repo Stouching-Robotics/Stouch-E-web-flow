@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Stouch Web Flow
+Name[zh_CN]=视塔数据后处理
+Name[zh_TW]=視塔資料後處理
+Comment=Data post-processing
+Exec=env PYTHONDONTWRITEBYTECODE=1 "@DIR@/stouch-web-flow"
+Path=@DIR@
+Icon=@DIR@/_internal/logo.png
+Terminal=true
+Categories=Utility;Science;

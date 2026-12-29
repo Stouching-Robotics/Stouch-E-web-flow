@@ -1,0 +1,8 @@
+* -text
+*.gve binary
+*.so binary
+*.so.* binary
+*.dll binary
+*.bin binary
+*.real binary
+/stouch-web-flow binary

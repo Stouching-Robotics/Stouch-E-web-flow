@@ -1,0 +1,4 @@
+#!/bin/sh
+# 包装脚本：用随包的共享库跑真实的 ffmpeg，不依赖目标机安装
+here=$(cd "$(dirname "$0")" && pwd)
+LD_LIBRARY_PATH="$here/../lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}" exec "$here/ffmpeg.real" "$@"

@@ -1,0 +1,36 @@
+# UTF-8
+# Windows 版本资源，给 PyInstaller 的 --version-file / spec 的 version= 用。
+# 版本口径：v0.2.0（FileVersion/ProductVersion 都是 0.2.0，build 位为 0）。
+#
+# 这个文件里的 0.2.0 和 common/version.py 的 APP_VERSION 是**重复**的两处，
+# 没有任何机制保证一致：改版本时两个一起改，再拿
+#   powershell -NoProfile -Command "(Get-Item '...\Stouch_C_Glove0.2.0.exe').VersionInfo"
+# 核对。HUD 顶栏显示的是 APP_VERSION，属性对话框与发布文件名读的是这里。
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(0, 2, 0, 0),
+    prodvers=(0, 2, 0, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo(
+      [
+      StringTable(
+        u'040904B0',
+        [StringStruct(u'CompanyName', u'Stouch'),
+        StringStruct(u'FileDescription', u'Stouch dual-hand single-IMU 160-point pressure glove host'),
+        StringStruct(u'FileVersion', u'0.2.0'),
+        StringStruct(u'InternalName', u'Stouch-C'),
+        StringStruct(u'LegalCopyright', u'Copyright (c) Stouch'),
+        StringStruct(u'OriginalFilename', u'Stouch-C.exe'),
+        StringStruct(u'ProductName', u'Stouch Glove Toolkit'),
+        StringStruct(u'ProductVersion', u'0.2.0')])
+      ]),
+    VarFileInfo([VarStruct(u'Translation', [1033, 1200])])
+  ]
+)

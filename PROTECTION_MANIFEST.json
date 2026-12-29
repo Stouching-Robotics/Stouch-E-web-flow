@@ -1,0 +1,1074 @@
+{
+  "schema": 1,
+  "method": "AES-256-GCM + PyArmor loader",
+  "python": "3.10",
+  "components": {
+    "stouch_glove_toolkit": 80,
+    "stouch-c-toolkit": 24,
+    "glove_offline": 13,
+    "sightac_sdk": 13
+  },
+  "entries": [
+    {
+      "path": "stouch_glove_toolkit/algorithm/__init__.py",
+      "payload": "stouch_glove_toolkit/algorithm/__init__.py.gve",
+      "source_sha256": "0c651b092b36dfe734acf05695e5835406c124b937849aaddcc9e98f9c869351",
+      "sha256": "3ff6d314211581c8d4bbd2e56a7a40ced5d3ac40d012f54a0ebaedbd3ce93e05",
+      "payload_sha256": "ba56ed62e1580b2b2c3ad4c2e625e6f37a5b86594debf726d199df9ec4814801"
+    },
+    {
+      "path": "stouch_glove_toolkit/algorithm/calibration_profiles.py",
+      "payload": "stouch_glove_toolkit/algorithm/calibration_profiles.py.gve",
+      "source_sha256": "118c976197d3264bcdba2a3245c553b3032cc3ad29adc27e7c0ee86ede57ec8a",
+      "sha256": "025efee7381e3e39aa0ab86536a25c42bd54a3e01793bcec39ef12c19ec9d495",
+      "payload_sha256": "fe68e5dd7a9d1e775cb69ffbd920e5e9f9b8261fd676c5273c1793634d13b1d9"
+    },
+    {
+      "path": "stouch_glove_toolkit/algorithm/calibration_session.py",
+      "payload": "stouch_glove_toolkit/algorithm/calibration_session.py.gve",
+      "source_sha256": "f7b943203e1e4078d206b3c003b765780335a48184f07adbf38f8208a7c6281c",
+      "sha256": "ef17b839f2b6ade0c11091a09905c9b8edefce29c83bce5ff45703a26c3a89d2",
+      "payload_sha256": "40c6eefc1ee01b49de86ff315b30a438eae68017c3253b0b5f8509793195a34e"
+    },
+    {
+      "path": "stouch_glove_toolkit/algorithm/force_fit.py",
+      "payload": "stouch_glove_toolkit/algorithm/force_fit.py.gve",
+      "source_sha256": "a9dc25cab02d86829e1e0f9c14a25909338618e963d2a57a5bbc875961e7ce54",
+      "sha256": "b2ca88a2c475783e7b978eff19c0ffad4c1d7f1fcc63ac1b1e551f599e562793",
+      "payload_sha256": "9d37d1c8ccd1d44451af10b484a44d381c9dffc3a86ec7c6ae0b08e80cf41747"
+    },
+    {
+      "path": "stouch_glove_toolkit/algorithm/glove_21_live_lite.py",
+      "payload": "stouch_glove_toolkit/algorithm/glove_21_live_lite.py.gve",
+      "source_sha256": "3a62b3e3e19e9f27dab285bcbbeb31d5b97db6055a9a734391927be845d6676b",
+      "sha256": "9776a8a33c0094eb2407bcba28676c559a368af50d0e2d36a9659f42bd5dd25e",
+      "payload_sha256": "a4342bdba86d3b3d2d9d158c10374dd9e645e45551e0b3e317f54db5dfffd960"
+    },
+    {
+      "path": "stouch_glove_toolkit/algorithm/hand/__init__.py",
+      "payload": "stouch_glove_toolkit/algorithm/hand/__init__.py.gve",
+      "source_sha256": "7b4c67609f0317de8b8e305216ebda51172b05dde2a51d308729f1f1abf47cb2",
+      "sha256": "228f1948d61d538a023bec8511888fd982ca902b1ad84abf215bbafd6aa5717f",
+      "payload_sha256": "b016ec8605c9f5324fcf036f444b614b1081cdc0e9042403a8b1fdc181da36ec"
+    },
+    {
+      "path": "stouch_glove_toolkit/algorithm/hand/safety.py",
+      "payload": "stouch_glove_toolkit/algorithm/hand/safety.py.gve",
+      "source_sha256": "d3b986a722a1f93990105d1a90b1214d4ae7ba7a7478a0929c799825c3b255f1",
+      "sha256": "77d499cf1ee9eaaf5d5392dbbc02314a8d2dee246dfc14b9c26ce014ab6e67a7",
+      "payload_sha256": "4c8bb9185af93c77059f108bb5eca5be41cd1b79e05a2617c0e7ae936d1a0a6e"
+    },
+    {
+      "path": "stouch_glove_toolkit/algorithm/imu_calibrate_cli.py",
+      "payload": "stouch_glove_toolkit/algorithm/imu_calibrate_cli.py.gve",
+      "source_sha256": "311ffbeb03f2c16032f475df613b9a029f085695897dd5faf2dc864c9b304dc8",
+      "sha256": "331a7a4ddc121f78fdaed99b3d011272d220abeff7190f7e7494c0a45d4be04d",
+      "payload_sha256": "fb8571aaaa344d6d3bdc1ca97028f2b6940cd2433bba7c1c1e2354fdff163f7c"
+    },
+    {
+      "path": "stouch_glove_toolkit/algorithm/lite/__init__.py",
+      "payload": "stouch_glove_toolkit/algorithm/lite/__init__.py.gve",
+      "source_sha256": "ca08bf0dce8dd998db72b3ada0e82c0580926a9c4573979c963896c7c81e1ef1",
+      "sha256": "d1d5a8b5958778f6ad1b7ff27f0ba58aeef3bedbaf87e861325c52a548eccff4",
+      "payload_sha256": "cb2dee2e6375b16976c3f2165c7a394f29fc3377b53748dab718c9f096aeecce"
+    },
+    {
+      "path": "stouch_glove_toolkit/algorithm/lite/calibration.py",
+      "payload": "stouch_glove_toolkit/algorithm/lite/calibration.py.gve",
+      "source_sha256": "8622612fda30cf08d40f354713b2bbe32f1cd83aead710dcb2f609a307dae00b",
+      "sha256": "9615dee0557575527bf60e07f6d170c4a735946201ec456f891f6aaf1a8f7ce5",
+      "payload_sha256": "c6d5aa030f668b051f19da0f9b50de18412ffdf6fcaef1ba5d0e6562b014ae81"
+    },
+    {
+      "path": "stouch_glove_toolkit/algorithm/lite/fist_preset.py",
+      "payload": "stouch_glove_toolkit/algorithm/lite/fist_preset.py.gve",
+      "source_sha256": "fa1dedff9783b54dde3c6844d4301273bc2967b251f47176b66574c47e730ee5",
+      "sha256": "8ff21778a9f7543b9abaadf69ae5eb809dd4e598b114dc6e7965a52257d33ccc",
+      "payload_sha256": "379580819f06303dcee44c15764ad34397572b364f156036a9b1db1ec2128258"
+    },
+    {
+      "path": "stouch_glove_toolkit/algorithm/lite/fist_target.py",
+      "payload": "stouch_glove_toolkit/algorithm/lite/fist_target.py.gve",
+      "source_sha256": "49e07ed8b53b1584df58fd5e20234fe66874a96af84917863c4294fde25586be",
+      "sha256": "cd31c43d8212a5542c97b81c8bfe3b356b152de5f1b9d7edf1d25e830b72b7d2",
+      "payload_sha256": "8267450cdd053b8b4d10bf9983f08a26f32d7d281d8f5bc4f1ccc545f71442a2"
+    },
+    {
+      "path": "stouch_glove_toolkit/algorithm/lite/gesture_retarget.py",
+      "payload": "stouch_glove_toolkit/algorithm/lite/gesture_retarget.py.gve",
+      "source_sha256": "aec07eb5d4f7edf0cf90575b713d19a53604581dceaaccce8f12183cb539d03e",
+      "sha256": "37da0e1861efd7d3cb0ad46adb77b86c27e617f38abe1bdb7629be3acd3363b8",
+      "payload_sha256": "efcfad381a4fff0d964cc2646b1ed87594c18efa6c6be2fb39e584ee58ac86f9"
+    },
+    {
+      "path": "stouch_glove_toolkit/algorithm/lite/hand.py",
+      "payload": "stouch_glove_toolkit/algorithm/lite/hand.py.gve",
+      "source_sha256": "08a4e2f6d2cf7039aed7ca6c7eb594b3dfd500988fb6a1fcf349a9216c32b19c",
+      "sha256": "1ce9b882d13aeec370b05a403a58a95f40a4bf5bdd61c1b3a7aba6e17d9fee27",
+      "payload_sha256": "c142b6cb38c5b10b30ab1d25986a91e115be378fbaf1cc55687f3be7b8411a05"
+    },
+    {
+      "path": "stouch_glove_toolkit/algorithm/lite/hinge_contact.py",
+      "payload": "stouch_glove_toolkit/algorithm/lite/hinge_contact.py.gve",
+      "source_sha256": "8e5043a3433adecd696655339d03e2e29ddfbc9bb548d82f060d955ba686bd0a",
+      "sha256": "9e1d4d1b8ba4f8aca70eafdfa7add4a99a3a180a9746364beb3f250b444c82b5",
+      "payload_sha256": "039d2b40456ca9a4c67f06ae5f447f1b5516076f6c6ba3a119b47e85cf9a16d8"
+    },
+    {
+      "path": "stouch_glove_toolkit/algorithm/lite/pose_progress.py",
+      "payload": "stouch_glove_toolkit/algorithm/lite/pose_progress.py.gve",
+      "source_sha256": "e0ff5f341267b87da495b29579947655c84ae4362a1c2c5ad7e7c2942cc92cec",
+      "sha256": "ad711369ced4a51732b58081c0274bfe8f6520a21f5aa9a678906c4195bdffb5",
+      "payload_sha256": "f933818d561b0042390a71b4802ce0b3571c51237162b355190982a82da11e72"
+    },
+    {
+      "path": "stouch_glove_toolkit/algorithm/lite/root_limits.py",
+      "payload": "stouch_glove_toolkit/algorithm/lite/root_limits.py.gve",
+      "source_sha256": "43fe724339c88c0682d84bf1e5243d807149106510b217dc13b631592f79f7e6",
+      "sha256": "1784ecd159acb903b28bb39bc14a7b6081d95449be71f859c049c409a35263a5",
+      "payload_sha256": "1cd56d1faf9cb24d4bf0ca3a9bb52cef3bf60536b081901415751bb1cf49ce32"
+    },
+    {
+      "path": "stouch_glove_toolkit/algorithm/lite/rotations.py",
+      "payload": "stouch_glove_toolkit/algorithm/lite/rotations.py.gve",
+      "source_sha256": "b6e876be622f7f0609c8c28687a89ebd063b119c1d8ff39ba8ed5c2b5055b859",
+      "sha256": "b96cbf60fc95cba1d2699ed934d8debeafb6457d252fc8496104331977ca2a00",
+      "payload_sha256": "ba4542f4198cebffd90c83361672a325184a9eedfd13916910f949958ffb9d0e"
+    },
+    {
+      "path": "stouch_glove_toolkit/algorithm/lite/sensor_motion_refit.py",
+      "payload": "stouch_glove_toolkit/algorithm/lite/sensor_motion_refit.py.gve",
+      "source_sha256": "dd82fbe43caac081103f2f05e5180b0f19ea00150dec60a1705f6a278f5f9c62",
+      "sha256": "b43697852787e75478bd7d06d348181d9e55c5c041efa71c3e93e139993c9746",
+      "payload_sha256": "77dceed53ec549a17982dc96bcc4a1f187da04b07d06b7f502a171658612a45c"
+    },
+    {
+      "path": "stouch_glove_toolkit/algorithm/lite/uncalibrated.py",
+      "payload": "stouch_glove_toolkit/algorithm/lite/uncalibrated.py.gve",
+      "source_sha256": "921d411bf20097e9d87cb0a39860170e1f82a0120dd95cea1e8e03630b5497cd",
+      "sha256": "47a0d8fcd62a043dc9d1911f50b8887a250b52ea7e5ec74746f4c4679bde1b14",
+      "payload_sha256": "73c87c28f34f9ab46d0b514d62d6acd15d719e7afc09b169263218a6d6219382"
+    },
+    {
+      "path": "stouch_glove_toolkit/algorithm/lite/usb_receiver.py",
+      "payload": "stouch_glove_toolkit/algorithm/lite/usb_receiver.py.gve",
+      "source_sha256": "6bc1661728450364f91dd26850412050fdd71458ecc53d6e971e0e5856c94d44",
+      "sha256": "533abac0c1bac49348a2160aa70c8c61ecf1b037c99b243eb9a6cfe9122ff147",
+      "payload_sha256": "82087d8de1791d830e4998974da60b4d5b00a2e4553052b3b06b0deb58951d00"
+    },
+    {
+      "path": "stouch_glove_toolkit/algorithm/runtime_backend.py",
+      "payload": "stouch_glove_toolkit/algorithm/runtime_backend.py.gve",
+      "source_sha256": "a1bb0f396e0822d530f4531082dfdf863e7366c77c0b2f5102e11cd391a594b8",
+      "sha256": "c5567d6a91f54fc7ad466030413a1370dff2e31ca020317a8cbb1a9f62072ed5",
+      "payload_sha256": "7289b6aad31d8080e790504aa6a1847e882be6ecdde976497065db1e21448bc1"
+    },
+    {
+      "path": "stouch_glove_toolkit/algorithm/solver.py",
+      "payload": "stouch_glove_toolkit/algorithm/solver.py.gve",
+      "source_sha256": "26c31f70ec97364b253f465b775b60825799a165dd263f3378b086d5a53d2428",
+      "sha256": "63aeac83f2df6c7c9e36406c6749ce4766952869b6bace2a012e10331f11b3f9",
+      "payload_sha256": "e9cf3fbd6e643fc2dbd926fca603beaef9eb29d96dba9923e7650fe888f3c868"
+    },
+    {
+      "path": "stouch_glove_toolkit/algorithm/utils.py",
+      "payload": "stouch_glove_toolkit/algorithm/utils.py.gve",
+      "source_sha256": "4e2ac1bd0807a1029e80499002fcc92bb651fd308c81d85c371c13c4f1a2a4f1",
+      "sha256": "a7fcd1602f28be5c2f7499b7ed57b0d819b86ad7651841ff5bbf179a30ff605d",
+      "payload_sha256": "4c96bd5e895e0ebb52504c2b371edd9f17836495316f7052ec15d0cf5bce719d"
+    },
+    {
+      "path": "stouch_glove_toolkit/common/__init__.py",
+      "payload": "stouch_glove_toolkit/common/__init__.py.gve",
+      "source_sha256": "ec4b640a093355187290a5f0a64b9673ef358c50e8bf775ec5ad25cca1d129c8",
+      "sha256": "d9eb26a923331b78cf5a821710f8e8e1fcba44f0c803d4c0753a095ebcb32421",
+      "payload_sha256": "3c30c35875f3009a1d5fcc3924e1590444cead322a696e478526c8162afa0a14"
+    },
+    {
+      "path": "stouch_glove_toolkit/common/calibration_limits.py",
+      "payload": "stouch_glove_toolkit/common/calibration_limits.py.gve",
+      "source_sha256": "4d170dec1c531fa3d0cd0dfad3f206f1fef14dc0ec7c0f0fc527dc159a49ce89",
+      "sha256": "160b265dc1e5bdd7d7e3b78fe0667023427207159572fbcdbb980cb70c426bae",
+      "payload_sha256": "aaa78816d557c85f25d276d224f183d72c71cb19da39208e171ecdc05be324c9"
+    },
+    {
+      "path": "stouch_glove_toolkit/common/calibration_root.py",
+      "payload": "stouch_glove_toolkit/common/calibration_root.py.gve",
+      "source_sha256": "6aae9e38773ccd6c0b72c19347370229d41657250642646f41b27bdd3ceb5f76",
+      "sha256": "9267e58e3a83a0ae33305e7b92da52980a0faf8eb036a393052f5e32fc931942",
+      "payload_sha256": "67072a7a309b0ace0a91c0c5b6f225b0e1274593d5acd7e467335da472d79b2f"
+    },
+    {
+      "path": "stouch_glove_toolkit/common/calibration_validation.py",
+      "payload": "stouch_glove_toolkit/common/calibration_validation.py.gve",
+      "source_sha256": "d88117f537249a97b2cfa9b9a0a9d4bfdca6a287514bad6831ba2fc04acbf3ad",
+      "sha256": "ed35c3539a4ff368c82978e6fb41ae54919fe0c692b9c7b482f7a7bcf66b9613",
+      "payload_sha256": "2b60f386b126b9a043bc62eb80906aae31f67f1b0cd3d95c34ea04b94c3aedef"
+    },
+    {
+      "path": "stouch_glove_toolkit/common/calibration_workflow.py",
+      "payload": "stouch_glove_toolkit/common/calibration_workflow.py.gve",
+      "source_sha256": "40b2e47795cf181de14c0d7d05df60e549d803cdcaee722e1a41dea0ecc8fa76",
+      "sha256": "5e76e2e54fa6800bdb912e88e5d7c2d9b491537b4385085342707635b400d6a9",
+      "payload_sha256": "e8936fe0dfe9edfd3569d4b674aef02527378f43a49a11765e2605420298354b"
+    },
+    {
+      "path": "stouch_glove_toolkit/common/constants.py",
+      "payload": "stouch_glove_toolkit/common/constants.py.gve",
+      "source_sha256": "93ae9d4bb6ebd05a1422ec0e0a596430ca63f5d0d7dde9687d46e37a0fd51740",
+      "sha256": "12dae2667a6a9df77197552c5073d1b50c37eabfc7ebaa7e06f1bfdc0914c5f2",
+      "payload_sha256": "7950d0196df6a790e3a54c6e1db4af703fedca1079349e7402bf742fd65cf8f8"
+    },
+    {
+      "path": "stouch_glove_toolkit/common/datamodels.py",
+      "payload": "stouch_glove_toolkit/common/datamodels.py.gve",
+      "source_sha256": "c8adc9bde1704f55d39e39aafb6e0c55ce785885662fab4cd16c336eabcc10ea",
+      "sha256": "4e1bac4dfe489a576a0934e5de267697fb9d81e276e3662a1d6b31f7d56f8938",
+      "payload_sha256": "222251bf2e1cc297724c01d8694e19abaf390fd33069b3cc8ab9ffdbbad01f81"
+    },
+    {
+      "path": "stouch_glove_toolkit/common/enums.py",
+      "payload": "stouch_glove_toolkit/common/enums.py.gve",
+      "source_sha256": "d866b9ff8e0ff185f32eb6390be1c520cd46d72b922dd5f0781c4ec408d3f304",
+      "sha256": "408ea64529fded15b0fa1a958cc26879b5812473dac0097a4b26b077e745fe05",
+      "payload_sha256": "95ee1b9ffb03f84580480d0d6222cf2c0fc28e7dab49c63bfe8a9525930d100b"
+    },
+    {
+      "path": "stouch_glove_toolkit/common/errors.py",
+      "payload": "stouch_glove_toolkit/common/errors.py.gve",
+      "source_sha256": "ce59202f85d4d586fc22c45b46bf969f4faf3b3312c689c0765fd26a6d3d8a16",
+      "sha256": "e1e3c1dc02d08b08524c2d1aefc52c2264b5c4f07a083c6180b5303d8fd99196",
+      "payload_sha256": "a67e85922e684340e3b89665b1088c42a90a5d43eabde6af30c4a1cb112aa4b4"
+    },
+    {
+      "path": "stouch_glove_toolkit/common/frame_pacing.py",
+      "payload": "stouch_glove_toolkit/common/frame_pacing.py.gve",
+      "source_sha256": "b3bf111280de2964e547be5a687b9ed8a2bfb60efaed596e80d9603ca50275b6",
+      "sha256": "09ad676986f9f2204284d60f854e5b906461138a002e76079563133a78b4f368",
+      "payload_sha256": "8a8a5d2db4162a0c7f981ca19661b5e0f27450b14dc6cdabc89f9c355ee690f5"
+    },
+    {
+      "path": "stouch_glove_toolkit/common/i18n.py",
+      "payload": "stouch_glove_toolkit/common/i18n.py.gve",
+      "source_sha256": "fbc5cbd65c035edab7726203f840730616efa42016c7ee579fb10e375e0bc64b",
+      "sha256": "4b202ef425a7d54bf16a1d7cb76c4b1581a80a30df7149ef246872633e5fee54",
+      "payload_sha256": "cd17bbbaa09fa7dd460da7b18568b2d3fc66cbb9ab1c3a75dfce545740e6cfd1"
+    },
+    {
+      "path": "stouch_glove_toolkit/common/latency_probe.py",
+      "payload": "stouch_glove_toolkit/common/latency_probe.py.gve",
+      "source_sha256": "74a436b6c2e333cf105b820c0e90793e75330862a3b4991f1e01c26638c710a6",
+      "sha256": "8fd404dccf8dec00eb16fe3ff2dd52d14f1827b74c04dc77c92d49270d068193",
+      "payload_sha256": "1ecc368e3a69c259e05986620fbdb9918d579f98233b3e5c5dbb67273a3b7141"
+    },
+    {
+      "path": "stouch_glove_toolkit/common/link_quality.py",
+      "payload": "stouch_glove_toolkit/common/link_quality.py.gve",
+      "source_sha256": "895f9953bdf84086f19b420accb9ba217f99d548936a6555e211715b7f07fc01",
+      "sha256": "967cc570c20cc665849cd4fcea45142ff46fb4d09c1cfd743e56e379077cd60f",
+      "payload_sha256": "8090b52b7bbd2b98d17eb6c19a096a1498226239a244eeb65eac96409297e5e7"
+    },
+    {
+      "path": "stouch_glove_toolkit/common/paths.py",
+      "payload": "stouch_glove_toolkit/common/paths.py.gve",
+      "source_sha256": "28734595874ea2922e3b07a5b54f210f445d41a7f4e0039d9e4c9547079fbf6d",
+      "sha256": "ac763646c0addc9f0ca3d0b54d437241091e5bc143cbe74dd7bbaaa51064bdad",
+      "payload_sha256": "19fdd5c1eebbb1603b8c716f581964c54d10512b08028a9d308720439198456e"
+    },
+    {
+      "path": "stouch_glove_toolkit/common/resources.py",
+      "payload": "stouch_glove_toolkit/common/resources.py.gve",
+      "source_sha256": "589e7a5730c05e6d7f1010c92153a31bff1e5bcc5974c81faddd6cbabf253701",
+      "sha256": "5ca085b888801c85b11a005ff23d789ba30d75e980fbba8ea46ed34456807386",
+      "payload_sha256": "6544f0d7db0d7954c8b4291e365eebb5a12860a6e18cef3937f98d1c44ffe84d"
+    },
+    {
+      "path": "stouch_glove_toolkit/common/ring_buffer.py",
+      "payload": "stouch_glove_toolkit/common/ring_buffer.py.gve",
+      "source_sha256": "8342f0b9bd2ed4261784ff93d31e8cc3783848f39e581edb81b0f8497c772ea9",
+      "sha256": "a01ccf99bb54df61dfc8477750464592a63d9ce2e2077e5ef7d41c55ba7f591e",
+      "payload_sha256": "795cd33b85afcaba3de1039ccdb42cc649682853e9b9fa38402bddca0eb1bd6b"
+    },
+    {
+      "path": "stouch_glove_toolkit/common/types.py",
+      "payload": "stouch_glove_toolkit/common/types.py.gve",
+      "source_sha256": "fd3e4db263708536132b4018dcb967e5e8170463fbe008d915bc52e4a5ad84e0",
+      "sha256": "fe96abb539f603ab0bfa9ec7b4b312e7b1ed4cf5f7b1c44906b875082d4c69a3",
+      "payload_sha256": "8a20961655b6093bdd4505867951df5f677789700ff4ee4a7c64da709b1604f1"
+    },
+    {
+      "path": "stouch_glove_toolkit/common/usb_cdc.py",
+      "payload": "stouch_glove_toolkit/common/usb_cdc.py.gve",
+      "source_sha256": "7385335426670f80ee431173c7053b021caf31cb7bf0a0cf801c0120d9fa38b9",
+      "sha256": "a0229995f0207027563a5e8c93dcddbe3508c060f0b52f2eb2c6a90508a37536",
+      "payload_sha256": "df3c784d38c19c0817edecc6a01e6ac5a26f38bf68df50299f82755de2cf290e"
+    },
+    {
+      "path": "stouch_glove_toolkit/common/version.py",
+      "payload": "stouch_glove_toolkit/common/version.py.gve",
+      "source_sha256": "95f61b5b18b71deb16b5cac00d460254168acfa1d780d0dc2440d54938e0cb2d",
+      "sha256": "7742f9e860166c79f7c9bf1f4204dbed1a3becd5875b3cd95d4f69effece8cdb",
+      "payload_sha256": "bad81547b0efe6fcea322c8f77fa302c25464f92edce150bd3b020c47e2894ec"
+    },
+    {
+      "path": "stouch_glove_toolkit/glove_io/__init__.py",
+      "payload": "stouch_glove_toolkit/glove_io/__init__.py.gve",
+      "source_sha256": "0ebba29dca02d7e4f2b9373e08efd1409dcb24fd7f6b6b7862cdfa86b606b618",
+      "sha256": "71988b9581689dc6364362cacccaafd96172dbc2c38f1b03e037a60283b4fee8",
+      "payload_sha256": "544f65811dd487b76ba01837c66563f5743c050b4751631470a32f29956e3908"
+    },
+    {
+      "path": "stouch_glove_toolkit/glove_io/bluetooth_dongle.py",
+      "payload": "stouch_glove_toolkit/glove_io/bluetooth_dongle.py.gve",
+      "source_sha256": "b5537f9205b1be7c6ceb2d2618498738cfbbd014483c6fbed33f573efcab95e2",
+      "sha256": "8c4f4c7921f2d1cfaece51532fd035ebdc76ef66ef11af72b371d356dfbc8863",
+      "payload_sha256": "834b43f76226416aea2e3fd49aed53512c05e14f289f6fb2e2a8b922992f0551"
+    },
+    {
+      "path": "stouch_glove_toolkit/glove_io/device_registry.py",
+      "payload": "stouch_glove_toolkit/glove_io/device_registry.py.gve",
+      "source_sha256": "9439f111910edd6a8aa38b6d7d3a1321aa9a525dbd5fc0b64393e483236c8107",
+      "sha256": "eda5928e36b0b184e3f98d286b72a6a0bcd8e21eaca411b5d18017074a49c14a",
+      "payload_sha256": "27105267a1c0320fedbbdb424660d57d0ee51db593c5644763c940f7f24edbbc"
+    },
+    {
+      "path": "stouch_glove_toolkit/glove_io/devices.py",
+      "payload": "stouch_glove_toolkit/glove_io/devices.py.gve",
+      "source_sha256": "5532edf608f727b29e0bc1a7c9d3fc828d733e1529c21c6b24c1b64acca5f7db",
+      "sha256": "053a9d5d21924ad5a24086d348d6c15706a6685cc4a9629f3c176318f7c1c424",
+      "payload_sha256": "7e50377d64141cd7365ff934d6406ddcd7e41661e5cf66d616f0cbc54f1b0eac"
+    },
+    {
+      "path": "stouch_glove_toolkit/glove_io/recording.py",
+      "payload": "stouch_glove_toolkit/glove_io/recording.py.gve",
+      "source_sha256": "6e8bef33c64a8bfa6fb4fe65774ce5e35ac53b9b73bb62594ca01be3c38a94ef",
+      "sha256": "b025c32e621aeac4ed26ec71acbfcc1e150a6f364353d372d9bbca16e88c9868",
+      "payload_sha256": "a376e2ff09ef93569ed3e38761c0d6ffbbed5afae89d74f9d4ec25d2edcdcb0d"
+    },
+    {
+      "path": "stouch_glove_toolkit/glove_io/replay.py",
+      "payload": "stouch_glove_toolkit/glove_io/replay.py.gve",
+      "source_sha256": "a62b8c61a757ddb171798489b45202beadbcef21cb05d6c8e977d55046bbee9c",
+      "sha256": "95753a5bbb605b375f0adc50b3ffb011ddf338125710d99d3d1ca01cfd34bbd9",
+      "payload_sha256": "474eb8237fd2df8a9bdfadd5dca337fc4923d604baa62c0d6e8a0bd405a9748c"
+    },
+    {
+      "path": "stouch_glove_toolkit/glove_io/session.py",
+      "payload": "stouch_glove_toolkit/glove_io/session.py.gve",
+      "source_sha256": "65b20bcc1de158428c963d64a34a75448ad278b3cb8849853c14ef24270773d7",
+      "sha256": "76e974915d93491627c059cb03721072e981e173f32a7b063792c48ce141e684",
+      "payload_sha256": "6a6cacb01fd676b76316b12e5b7c1ab8c7b9939c54bd4fafa48ea363cb3171f8"
+    },
+    {
+      "path": "stouch_glove_toolkit/glove_io/single_recording.py",
+      "payload": "stouch_glove_toolkit/glove_io/single_recording.py.gve",
+      "source_sha256": "ed257c953710e4639b84d2cbcdc600c8bc6216493d404f6c51cce200cda1f251",
+      "sha256": "3bc3e333d8874ddebebfcf5c90efb3598d10ab82941ed25c6a8a8231b4c16c5a",
+      "payload_sha256": "efa11fb6b059fa5669587e82bc428c8dc5d2753a35aa0d74b41922e51966abf3"
+    },
+    {
+      "path": "stouch_glove_toolkit/glove_io/streams.py",
+      "payload": "stouch_glove_toolkit/glove_io/streams.py.gve",
+      "source_sha256": "2073b4bb3a83a020b050f3e68772d941f4da3c6556ae115d4f93bfa99d625077",
+      "sha256": "d452e90252703e80165059ba02ba4d756d974bece6ea2fc7ea0ac87c0162ae80",
+      "payload_sha256": "16963a1050b12347182de2078273724311f294fd73e30375c7c597c1e764c396"
+    },
+    {
+      "path": "stouch_glove_toolkit/glove_io/usb_protocol.py",
+      "payload": "stouch_glove_toolkit/glove_io/usb_protocol.py.gve",
+      "source_sha256": "7e899330de879a9fb9ca13f9526d71c524e17d54c6387625a86e713f7bc241d2",
+      "sha256": "546860729629985bd57b7e6f120619eec78a5cde3afa8e82abe65738966fcdb5",
+      "payload_sha256": "2ec8b5598892f89e51d1b617aa6a833f0a4748169af0a6ae7e1296adfa964f20"
+    },
+    {
+      "path": "stouch_glove_toolkit/gui/__init__.py",
+      "payload": "stouch_glove_toolkit/gui/__init__.py.gve",
+      "source_sha256": "fcf87de2013da8b2fe1358e07222d7e0b06afb3cea381d3c5ecf9bd0d5fb9b7f",
+      "sha256": "db5d897535b1b4ebca4472c4e8b1128c5894a87db2dbe3a0eb2b204866bd0961",
+      "payload_sha256": "b71c05c6d2b5bc6d4a792d44480310756923bfc002a4a6df7a76a39dab713280"
+    },
+    {
+      "path": "stouch_glove_toolkit/gui/live_3d.py",
+      "payload": "stouch_glove_toolkit/gui/live_3d.py.gve",
+      "source_sha256": "f1c3941451afe9a834726590d49935773fd30bedecdbb7627e8acbb90176a0e3",
+      "sha256": "582d8263b788d6847473dcd81a74007cd463d956f371f8dc6017f5d1669ffeb9",
+      "payload_sha256": "e65ae6eedce50b601ab01b480480dfe6334b7bfd35077241e5fbf0fb10e4f11b"
+    },
+    {
+      "path": "stouch_glove_toolkit/gui/live_3d_bimanual.py",
+      "payload": "stouch_glove_toolkit/gui/live_3d_bimanual.py.gve",
+      "source_sha256": "34e650e63b3955d3be2cc29a0b8250a6869a5e94a5dc29754075a931bbb1598b",
+      "sha256": "560ff630906f8171f0928df4b464e560d744f866b5c45333f11f603e65a4a7eb",
+      "payload_sha256": "3c5ff712ccd75311bd11a930e2a5ee61ee13d6c7b674169a898462960695c812"
+    },
+    {
+      "path": "stouch_glove_toolkit/gui/pressure_linear_fit.py",
+      "payload": "stouch_glove_toolkit/gui/pressure_linear_fit.py.gve",
+      "source_sha256": "dce76f92a8a30bac6e1791f5fb79e4dead177914b9e77082b24c17671f39417f",
+      "sha256": "d353707ab84acc1138d74914c7444656501606cc7a02ee7e8f25c25883033717",
+      "payload_sha256": "0c5ee356e09d2a27d834d27e7e5fe1b471eaa24c0ab45488fe6776566eba9492"
+    },
+    {
+      "path": "stouch_glove_toolkit/gui/rendering/__init__.py",
+      "payload": "stouch_glove_toolkit/gui/rendering/__init__.py.gve",
+      "source_sha256": "a1e68c182681c12940b463c1e990424ad8a1f1de72d8305181195c39b41cbbc0",
+      "sha256": "22c8b44e948a1966bb364fb9420bcfdd0cf5dad53d9a660c49e32014c8a185f4",
+      "payload_sha256": "74e32abf57b37c519dd77fcc0ac31f75bc0649e9585b1a50234b8ca48b7f2500"
+    },
+    {
+      "path": "stouch_glove_toolkit/gui/rendering/replay.py",
+      "payload": "stouch_glove_toolkit/gui/rendering/replay.py.gve",
+      "source_sha256": "e0d55a514ab45e11343be90ef9ea989b526930b695e8eaa84067d7bf50d61e0e",
+      "sha256": "8f4e5b2ba7dd5d0d48c6f83cb9abe2ab070e0cdd364b587a004c975955eeab8d",
+      "payload_sha256": "5f4a3a955116dd2e1530896fe204ba4402cd1518588edce2910b720cf88bb716"
+    },
+    {
+      "path": "stouch_glove_toolkit/gui/rendering/tactile.py",
+      "payload": "stouch_glove_toolkit/gui/rendering/tactile.py.gve",
+      "source_sha256": "cf6a5471dd71fc51ebfdb2de6761f19ae40ea4388dd54d5bb0fa0bc47323a03d",
+      "sha256": "f02ac0a0b50752e859620b34878cf6824be743c588e461f72981db35f2cccdcb",
+      "payload_sha256": "6c168db9aa3bd203340e6bd6283b044beb39c21350d6022f7c3dec57a53ade3c"
+    },
+    {
+      "path": "stouch_glove_toolkit/gui/rendering/tactile_overlay.py",
+      "payload": "stouch_glove_toolkit/gui/rendering/tactile_overlay.py.gve",
+      "source_sha256": "32f7acfd8d8c6bf0682c8018e0b2eedbbf32f737c692e6aeab168ebbd0b02216",
+      "sha256": "cba93e2b08291380d793dd1c54f9d2e154210c67a31bc7fcbfd17da9c2a2e595",
+      "payload_sha256": "055e7a260b78af02a9993cb4cb599528d44be80bc53cccb428093ec410997b77"
+    },
+    {
+      "path": "stouch_glove_toolkit/gui/rendering/tactile_pressure_hand.py",
+      "payload": "stouch_glove_toolkit/gui/rendering/tactile_pressure_hand.py.gve",
+      "source_sha256": "20e841dde16c2fc917199e47e7ad2451e35cd6a06602ae4c6fe0be39ffe23d87",
+      "sha256": "98c63da95c21c5bfd781876f3de5af35912e632fede2b1697394ae626f1d1397",
+      "payload_sha256": "4ec056bbe4015c7df0fc2c7eddebe0737635f836f668951c5eaae4f51d3a0829"
+    },
+    {
+      "path": "stouch_glove_toolkit/gui/tactile_processing.py",
+      "payload": "stouch_glove_toolkit/gui/tactile_processing.py.gve",
+      "source_sha256": "ca2f0c9a757a2c1ee98a49d80bbcab92da087ab8e110ad774305838372e17bb0",
+      "sha256": "f79d2ff2e43f3c8703870c564602655a3a66ba151efbc181c49e53a5cfd8a160",
+      "payload_sha256": "aae0b7344efadfee73f4c2035e63074f385c706a4f5c0a43bc9eb866f2205ce8"
+    },
+    {
+      "path": "stouch_glove_toolkit/sdk/__init__.py",
+      "payload": "stouch_glove_toolkit/sdk/__init__.py.gve",
+      "source_sha256": "43890b25421ec49113ba207be06adf0deae63f690f92cf7e75025bfdd8ede79c",
+      "sha256": "04584d86b587eb347597b9b1274392f4d2e2d49f80d2ecfb733f80b0b0bd20a4",
+      "payload_sha256": "8f694f8d0502f5b829f446bcdd32ae42f84bff6ace84080616c8b4d1c74484f3"
+    },
+    {
+      "path": "stouch_glove_toolkit/sdk/_streams.py",
+      "payload": "stouch_glove_toolkit/sdk/_streams.py.gve",
+      "source_sha256": "aa74552819a08754d770499e3a726a3a38b15829c1fbd03858d164d16eef5702",
+      "sha256": "440c1951416938154858df0142a54a4381dfb3edb3607cf9f24878d216a5a031",
+      "payload_sha256": "fe76acc74ed93baf8fe1101a55c9110767a3f1900276c43f7d469f3875641668"
+    },
+    {
+      "path": "stouch_glove_toolkit/sdk/api.py",
+      "payload": "stouch_glove_toolkit/sdk/api.py.gve",
+      "source_sha256": "d07b36dbf1fc49db917e28b11cab6324b096b696f498f5584580630488e32496",
+      "sha256": "fc6d6a4b535854c4d965843ffe6c0989870be13965740eced1da746365b5b332",
+      "payload_sha256": "7fcd55d0f403846bbee731cefc0e5fe1295d763e22017bfafb888706d8c561b6"
+    },
+    {
+      "path": "stouch_glove_toolkit/sdk/bimanual.py",
+      "payload": "stouch_glove_toolkit/sdk/bimanual.py.gve",
+      "source_sha256": "03fde3656882dfde9b8403482f92d26ab1c8d01cf4ce213a132e3cb2e3487982",
+      "sha256": "f8d56329aef733583bd35d750adc4b234bbbc49343dce5a4bfeeffa3f8d9236d",
+      "payload_sha256": "55729274e25752ac9d5d7769c16752d9738a9e611df00e8a6757c63bac7131cd"
+    },
+    {
+      "path": "stouch_glove_toolkit/sdk/calibration.py",
+      "payload": "stouch_glove_toolkit/sdk/calibration.py.gve",
+      "source_sha256": "86ff97d1b55addcc1debe85693fbdfa144ed4eca90ca1b734c39353a49cd299f",
+      "sha256": "72661a3a32eff533e5f869b769fb6fc4e0a71d2b81e07691623d653fcb17c6df",
+      "payload_sha256": "8215c245bb489085a0e2aa8d18c386e28fae2dac99a778f4471a5370151af848"
+    },
+    {
+      "path": "stouch_glove_toolkit/sdk/device.py",
+      "payload": "stouch_glove_toolkit/sdk/device.py.gve",
+      "source_sha256": "24970e61a10d6a6f19ddc2be372c2ce4e3cdf6050b4f317a934469bc3fc3d680",
+      "sha256": "d82cd4f5b1d1ca955e7689a6767ce6b8e796c2742e470a5e8426c4b1966316e0",
+      "payload_sha256": "c4028b6f8dd60e5ffd48bd2dfe0a361f1aa81c77d451d4cada561f81f7f4b01d"
+    },
+    {
+      "path": "stouch_glove_toolkit/sdk/facade.py",
+      "payload": "stouch_glove_toolkit/sdk/facade.py.gve",
+      "source_sha256": "461a25b20b2629f600312dd10c9edac28c29fa3ccfca2b80d179b19dddae91af",
+      "sha256": "8de65138ef79d2f0175381e5284b155881c0411441bce2b6dd69130cd21ae34c",
+      "payload_sha256": "c3d86ff778d4208826ae830b979c8266cdb71fe78975380405b8c481844322e6"
+    },
+    {
+      "path": "stouch_glove_toolkit/sdk/force.py",
+      "payload": "stouch_glove_toolkit/sdk/force.py.gve",
+      "source_sha256": "d7d3775e37a4e136dc3eb0bc9aef1b11d611b900045328e9f9af4c6d61d78e97",
+      "sha256": "586dc381a37ff2cdab42516b0e20bb0ee97f9ee30b284db22f28c1e61de2b946",
+      "payload_sha256": "b322801597df1fd140edd0d7543fb76c4dc79e8edd784f34eecc9c3aba279da1"
+    },
+    {
+      "path": "stouch_glove_toolkit/sdk/force_codec.py",
+      "payload": "stouch_glove_toolkit/sdk/force_codec.py.gve",
+      "source_sha256": "926ee79e9296743968788c296323c6f6cfd8bb0ba27c66fcb8f5526f9bcdedb1",
+      "sha256": "a160131c246cc5bc9470052907c3413c071d66dea898eab62ca8bb312dcde577",
+      "payload_sha256": "77831a67bc8467fb8cf778793a7c6909e8aabd05ea93ff544e046d06f3f7ebd8"
+    },
+    {
+      "path": "stouch_glove_toolkit/sdk/glove.py",
+      "payload": "stouch_glove_toolkit/sdk/glove.py.gve",
+      "source_sha256": "032887a0e0bb3f4e47af5011943d8eff6a5b9f5c9b8bd2a2dc74e698ad6d141a",
+      "sha256": "df51325db76134f69294058ef02ed4f2654c63543d74bb710bf94ba9157fc9d9",
+      "payload_sha256": "ea544d3232ef365f018565bc152e3e1f2a4ba8a43b4c1e0157ff7cc1f77402dd"
+    },
+    {
+      "path": "stouch_glove_toolkit/sdk/mag.py",
+      "payload": "stouch_glove_toolkit/sdk/mag.py.gve",
+      "source_sha256": "cd0093fedc9d0ee954b681065bacb43f03a0d4223863eabd0e20e9711ab6040b",
+      "sha256": "02b45ea674cffe25f1e3f448226a9dd218099bb5de6be0558132dea0e99ab4cf",
+      "payload_sha256": "cc41b994d8d2b20b0a36dd4d8d96bd754ec686d048260fb76b638e4087eca4d4"
+    },
+    {
+      "path": "stouch_glove_toolkit/sdk/pressure_fit.py",
+      "payload": "stouch_glove_toolkit/sdk/pressure_fit.py.gve",
+      "source_sha256": "614e3750f4723c03d57c5d47bf74f7d27819a897fd66428d1b141b4e87c3b34d",
+      "sha256": "9de5e974d02cb7eeaf395e5ff2cc5718259b7f24a697877883c9fe8c4c1bb432",
+      "payload_sha256": "64f329512644cf3524b42cf148b9d265c5213c832af8e0957b74aa9309f572fa"
+    },
+    {
+      "path": "stouch_glove_toolkit/sdk/recording.py",
+      "payload": "stouch_glove_toolkit/sdk/recording.py.gve",
+      "source_sha256": "5a3b5f36d5d19e86bfd9819d40efbcf138655d300164b95e6f8d92a2b39eeeed",
+      "sha256": "6ca101c4f424022a7bbc5d197bd0c30549050b0580b49c19ec15685512863d64",
+      "payload_sha256": "bc50b2d1cd3b4c0291eed17488d0f9a26804c563a2714e67a82c3539dd03d6b6"
+    },
+    {
+      "path": "stouch_glove_toolkit/sdk/solver.py",
+      "payload": "stouch_glove_toolkit/sdk/solver.py.gve",
+      "source_sha256": "d5282d695b037b5ae52722682d25a7371e47e24d8c2e789e0710679a5b60c0e6",
+      "sha256": "a3f684b5aea3141a205906890d830651e5817635235b103fc1cd27a30149c2c4",
+      "payload_sha256": "cb12f5a4284e1c36cceaff774d0f6235b8843e7a232032ce4a55cf63f236e726"
+    },
+    {
+      "path": "stouch_glove_toolkit/sdk/transport.py",
+      "payload": "stouch_glove_toolkit/sdk/transport.py.gve",
+      "source_sha256": "b3ba2ea0b38dfa3d2c776e29209764542c404c4f658b12ad009b1a5a8673fcea",
+      "sha256": "c93ab0df12ab84eaf71bea1e47bb74599697e24fbd015f008a994449dac63ee7",
+      "payload_sha256": "47ca73724614bde7773c2cea38b461628df0fe4243bb95f964d27ed4281e7861"
+    },
+    {
+      "path": "stouch_glove_toolkit/sdk/types.py",
+      "payload": "stouch_glove_toolkit/sdk/types.py.gve",
+      "source_sha256": "94da853f5418cadd9092def48a5fff1f63189c432b93f89ac3181ea12576b9bd",
+      "sha256": "1ac3306fc864133a4a3d396189179047c328b6220bd87f3bed00bffacd5e7f80",
+      "payload_sha256": "32c4dbacfd6108f59c871c7924d06aa2036eda4db0bd3a4cc1ab083f03e2b08f"
+    },
+    {
+      "path": "stouch_glove_toolkit/sdk/user_facade.py",
+      "payload": "stouch_glove_toolkit/sdk/user_facade.py.gve",
+      "source_sha256": "8c6577a6cba53accbdc592f1257203e22e84e6c8013dff93dc39ebadbde7e321",
+      "sha256": "6976b1944fda3b912f0c52d8720bf51533cb597d83e4350c843eb41c5e2caf77",
+      "payload_sha256": "07cd10379b28fea17f31807e147273cac54a00e3a565c324ea4c5371f67e53e1"
+    },
+    {
+      "path": "stouch-c-toolkit/calibration/__init__.py",
+      "payload": "stouch-c-toolkit/calibration/__init__.py.gve",
+      "source_sha256": "2cef2c7db7e6c6edc4f7b4df129572e425af1ad291a1eb6f6c545c99663f5349",
+      "sha256": "82273d0449b2d006730afdd2675d71a238269c9c32e79ed1b9c8c27ff9919b2b",
+      "payload_sha256": "4c78566001b955b660842126a8cd367dcfee5bddaad97722e6e22cf847f47f81"
+    },
+    {
+      "path": "stouch-c-toolkit/calibration/provision_flow.py",
+      "payload": "stouch-c-toolkit/calibration/provision_flow.py.gve",
+      "source_sha256": "fb543437e2ea52b5a4fdd838c79a1eb95605c2e5904b546d406e2c12accfaaff",
+      "sha256": "6655eed7d5a86add4a2fbe638b7a7d8a8d8524e3adac83daba965f8bce00b5c3",
+      "payload_sha256": "29feb90379b289176e9993dd38c6edb12b3aa4b12517938304b3ff9e3bcba663"
+    },
+    {
+      "path": "stouch-c-toolkit/calibration/provisioning.py",
+      "payload": "stouch-c-toolkit/calibration/provisioning.py.gve",
+      "source_sha256": "7d27d9e17af336a10f93fb2747e6adafa9f2ef5dd92de65634117e73ff76787d",
+      "sha256": "a21c51805607228566d9c737a83817f164b42627920f0cd1393cd35f970e637a",
+      "payload_sha256": "eb85124aa01b4ac9c1d4a7af1cd1eb00c36b6d5a6f5df59e0711822001ae10e3"
+    },
+    {
+      "path": "stouch-c-toolkit/common/__init__.py",
+      "payload": "stouch-c-toolkit/common/__init__.py.gve",
+      "source_sha256": "fe88331e8fb634ec94f8c288997d0ae45d5d60114b0a2715309f7f9b02455f40",
+      "sha256": "e74bb487819fc48ee4dc85cfe7ab6949c66e68ec26ec1ec0e72fd840491c8441",
+      "payload_sha256": "a98d92ed2c800a756de499514a49fcb72139d830f7fdd218dc2cda9edb3ee2c7"
+    },
+    {
+      "path": "stouch-c-toolkit/common/errors.py",
+      "payload": "stouch-c-toolkit/common/errors.py.gve",
+      "source_sha256": "f11c4732c2c962cbb246a265263e044b263d4da1f661c9c53379c9db06661697",
+      "sha256": "afd976ea948faa0bb091f9d851f1cb42bb15f08b6c0fbb2a1cc531be0b18e951",
+      "payload_sha256": "6dc9b8ae6ea476e73603dca6d9da3f8bf833711090fa0490b23c968592cc4a85"
+    },
+    {
+      "path": "stouch-c-toolkit/common/hand_side.py",
+      "payload": "stouch-c-toolkit/common/hand_side.py.gve",
+      "source_sha256": "07bfe790e0ed94341523a6257eff07754335f7eb56fdd89c38e44309cffecf3e",
+      "sha256": "59dfd1f3e3e64c389e476dc0c2a5e6de3b2517479e0e1ef8ec2e8c37318dfa8c",
+      "payload_sha256": "f71225c6fa3e301438723fc618383f4f7ed17433df8b73619d4c126bd5cef3fc"
+    },
+    {
+      "path": "stouch-c-toolkit/common/imu.py",
+      "payload": "stouch-c-toolkit/common/imu.py.gve",
+      "source_sha256": "1a1bf21cb5ac4544abf27d3a44df64b01e07e4f8f50487c7ab41c3e30878bfd5",
+      "sha256": "2f64bffd4a4abb7e047e2fa734dfca33dcdd13e3f6e0a90a49f89209216f10b4",
+      "payload_sha256": "f228dcfe58792a01e0f64806bc7bb54b648429780674a02aa2bf7291c3448caa"
+    },
+    {
+      "path": "stouch-c-toolkit/common/latency.py",
+      "payload": "stouch-c-toolkit/common/latency.py.gve",
+      "source_sha256": "81dbb6c311dae9ce82495824dc4f797d7ce1934fff8ad3af0f783f29fd0ddefa",
+      "sha256": "edaf9a98bef80bef9ce0ecdd07d04c26ec99cc7bc0c29c8481259c49a9653f96",
+      "payload_sha256": "86de0b01c52f686fdf2d6d983230b183a9d62b17362f10c09766f1e57a2793fc"
+    },
+    {
+      "path": "stouch-c-toolkit/common/paths.py",
+      "payload": "stouch-c-toolkit/common/paths.py.gve",
+      "source_sha256": "7c5ea774912c853150ba8ec1f05d92c44c0ddb25f7e6c50f6da671186c68913b",
+      "sha256": "b0586689edf757ec34c4dbeef3cd6e3a87920582472df04af1a760891e344b12",
+      "payload_sha256": "0508a25d4400658ef8c36b74efcd6b31a0b0a057518c22407c1329c620952153"
+    },
+    {
+      "path": "stouch-c-toolkit/common/rate.py",
+      "payload": "stouch-c-toolkit/common/rate.py.gve",
+      "source_sha256": "225ab6677be2f882bf23a764cd91cf3fdcfc6c0aa29035575df5205d292fcbb3",
+      "sha256": "1841016b99d79dd5d298b81a7b71a9048d0a636d0e239bead902949f9e1ac96c",
+      "payload_sha256": "7554d6cf84959b39522f9a869e278fdbca2c55fa4d3ddc4398a6520d72b2b326"
+    },
+    {
+      "path": "stouch-c-toolkit/common/types.py",
+      "payload": "stouch-c-toolkit/common/types.py.gve",
+      "source_sha256": "1942efc64e8e81048e0e6099087120887729990ba6462c865250766ede819d37",
+      "sha256": "a6bede34ca283a0824680e995859c422d5ff43ef89179e713fa04b75226adec6",
+      "payload_sha256": "3bae792afb57a25120e54b733eb2c52a98b4b57d5fad5d13588c38b3612a2c60"
+    },
+    {
+      "path": "stouch-c-toolkit/common/version.py",
+      "payload": "stouch-c-toolkit/common/version.py.gve",
+      "source_sha256": "6e6caf19d1e802c8311806c7db3cdb3e6cbc1a7d59947dc61efc7ef2e7d9e5bd",
+      "sha256": "d7f7b84a1774848564ca74a08b970dc4902b0e3c95896692689b6583903e6520",
+      "payload_sha256": "67e34c0be2d5304f6a9d269ef551f5165b57fded051e890795deb62a26aea9df"
+    },
+    {
+      "path": "stouch-c-toolkit/glove_io/__init__.py",
+      "payload": "stouch-c-toolkit/glove_io/__init__.py.gve",
+      "source_sha256": "213140d65e8605477c35359fb8000e52368f82572591668eb0fe2a3d75c973e4",
+      "sha256": "d2a898d19c67aed971b67b8c2d1b3423116155b9c5ef66ed216bca5d1a65ab09",
+      "payload_sha256": "e786da26d365fc00a10ea7914a195ff74e1aa1759745f4cc894948fb8c3b0e00"
+    },
+    {
+      "path": "stouch-c-toolkit/glove_io/discovery.py",
+      "payload": "stouch-c-toolkit/glove_io/discovery.py.gve",
+      "source_sha256": "7156083807d0ba0612d24b96254bd88f3de1d1af389a6f58183893c50d83c7b4",
+      "sha256": "40efaeb4c6f0a1b48918cbbda80718526507e9c043980fc5a6b5642e111d2360",
+      "payload_sha256": "370523dd2f878de7d55f274bb8c49d01ae9bb4b2b91d2d0cbbc26a1a713d49c7"
+    },
+    {
+      "path": "stouch-c-toolkit/glove_io/force_model.py",
+      "payload": "stouch-c-toolkit/glove_io/force_model.py.gve",
+      "source_sha256": "404cbadf7a04e866db8b5ae649fbe0b976c12e846134d2baf18dd44b9279ded6",
+      "sha256": "850a8f0e485127e6a9b27ada38624b5d9ad2a45386e3304fe6cc7572fd1e7634",
+      "payload_sha256": "beada2d603bd91216aecbf0fde250824adcb2f8ce09ec11bb5e515baedd1a014"
+    },
+    {
+      "path": "stouch-c-toolkit/glove_io/layout.py",
+      "payload": "stouch-c-toolkit/glove_io/layout.py.gve",
+      "source_sha256": "07354ea53407a8dd38641b592a43dbeb39986ce85a4d57285959eb8ad2050a0d",
+      "sha256": "7c8b2cb2f678486962acd2bb362c9abdf2861edc0bf192e735cca167494581a3",
+      "payload_sha256": "cc9f1763ec975e3b6a2a5f4e391503daabc9b880619689321c28ad99cdc6f0a2"
+    },
+    {
+      "path": "stouch-c-toolkit/glove_io/parameter_block.py",
+      "payload": "stouch-c-toolkit/glove_io/parameter_block.py.gve",
+      "source_sha256": "e444506840e20a001404f82ae3a3421137c574e18729db34e430ee298fd8057f",
+      "sha256": "c76c2fa248ddd6c3a192b64fdefd06f7089dbb299be0b41208b7ed226a66c3fd",
+      "payload_sha256": "0a5c3f1540328d09227f9aa1006a325545916b1b17a581cc30beeda1445e175b"
+    },
+    {
+      "path": "stouch-c-toolkit/glove_io/protocol.py",
+      "payload": "stouch-c-toolkit/glove_io/protocol.py.gve",
+      "source_sha256": "818e1147d3a4801547f9ffa37bbe143554706b92212df871047f2cd3ef041ec6",
+      "sha256": "2031349441a4993536e9ca50779fb32db145f8e02edcf12e3e13ca9e686e04ba",
+      "payload_sha256": "e3f492e80a44bdf1ac566088ddc7d04862438298ab4b46e02fced8640d261ac6"
+    },
+    {
+      "path": "stouch-c-toolkit/glove_io/streams.py",
+      "payload": "stouch-c-toolkit/glove_io/streams.py.gve",
+      "source_sha256": "7c4d3d0c4e4422cc6a3c821d4ac718880946c1aef71c08493f6267ddb639425a",
+      "sha256": "2bd57f1372e3fe3d8e54eef46194a80112cd80af6f102b79b0eea4c63a465692",
+      "payload_sha256": "9c2920562edab35f126b3fb999c5b7c784ccf4c15ac04bedccec5deeb5a1cc5b"
+    },
+    {
+      "path": "stouch-c-toolkit/sdk/__init__.py",
+      "payload": "stouch-c-toolkit/sdk/__init__.py.gve",
+      "source_sha256": "b428ff5a6ba2e0fb7e377a07410de58a9ae14a5fe63b743bb86f33d3b7dd3920",
+      "sha256": "486d0cfa511e70f8f4aa010a8a874d1ff2dc2dbf4cf824f54ccdddc0b53b7396",
+      "payload_sha256": "af99025c5e6a180773da28f1c10c6a52611a00727edda09ad043fd0d3d414a43"
+    },
+    {
+      "path": "stouch-c-toolkit/sdk/admin.py",
+      "payload": "stouch-c-toolkit/sdk/admin.py.gve",
+      "source_sha256": "0c3fac26ab6621339b88f14f9f6efc353e38afc88d8939b337d47c499498c55c",
+      "sha256": "8d2cb031ea9afe9ddcfc658b9cf2e8c8b1f3494879e79b43cd1ad5a63359eb8a",
+      "payload_sha256": "b475a0398b87b9b426b3a8fd187a8c1afc750eb6716362189235b3830b473bd3"
+    },
+    {
+      "path": "stouch-c-toolkit/sdk/hand.py",
+      "payload": "stouch-c-toolkit/sdk/hand.py.gve",
+      "source_sha256": "5fa1cf510eba92c34d8d07e5224308cccb3a72cf92beaad041ecc313885ed4b7",
+      "sha256": "906ad0b860d90505ba8ae6a2f471a1caf9a8f0d52e81e01e66b9aba8a5df1174",
+      "payload_sha256": "9ded46b0c93064342a7614469b8d311b3ef7572adc57dea1645a48076b19d75c"
+    },
+    {
+      "path": "stouch-c-toolkit/sdk/session.py",
+      "payload": "stouch-c-toolkit/sdk/session.py.gve",
+      "source_sha256": "d186a8468c5131f89ad191fb449fbdf5355ab474fb02693da1b5aaf6e3d590b6",
+      "sha256": "a9d9c3a1ef5d0f20936f9a52e3e8b0c11a586d7cf2a4c2ea440ef8248acb3926",
+      "payload_sha256": "09f6380ae8eb71fda32c8813f056b24e2c962af278d8da48c485fe17e0ac56d4"
+    },
+    {
+      "path": "stouch-c-toolkit/sdk/user.py",
+      "payload": "stouch-c-toolkit/sdk/user.py.gve",
+      "source_sha256": "aa37eb6e4582edab1d2da6d8b3189ae6cc60c94e8bd1ccffe1a5bbe0f37e5bee",
+      "sha256": "a00b7881388d2e4291a388b6bd0bd4d179358ee5e02bb2669420eead01f662ec",
+      "payload_sha256": "e75fca6f720aa337ec1aca6cf474f756761b951f7252e5797ab17ff497e97f57"
+    },
+    {
+      "path": "glove_offline/adc_baseline.py",
+      "payload": "glove_offline/adc_baseline.py.gve",
+      "source_sha256": "5dbd0ff7951d77d1c0437b16f93a9f5345916e5fac9acea5a1f9023c79250b85",
+      "sha256": "2024204abff29eefe66ba142456f30f55dbd47e1c4dc32d9469441edc841b26f",
+      "payload_sha256": "48c074245e3b447bbd40ef23417813b250dc4c38125697bf6c2a93e83bf4c248"
+    },
+    {
+      "path": "glove_offline/camera_timeline.py",
+      "payload": "glove_offline/camera_timeline.py.gve",
+      "source_sha256": "9f703809769adfd9d2368e074671d0c7c2d5fb48aacf98ef116d721ed8b1f59c",
+      "sha256": "7fbe8c6666ee64486a566bf54672d64071d901e7ddee9b4dce706bf5ebe976d1",
+      "payload_sha256": "2ddfa9ebcec269a3b030a433a2036479c4100c2dbc1c040de8ae6f07ef0567f1"
+    },
+    {
+      "path": "glove_offline/hand_mesh.py",
+      "payload": "glove_offline/hand_mesh.py.gve",
+      "source_sha256": "2b8460acbe3ba1357da0ccf35f3271eebdb50befb0099ebc3f301ec9b019c1be",
+      "sha256": "84669cb4796d1d4f21d8fe66e174b9b640b7250454d727175f3a48f0100c1156",
+      "payload_sha256": "5346f66751337063531f18f98b2346b016c66eaa1dad09df169c6a91c0ae334e"
+    },
+    {
+      "path": "glove_offline/mp4_stereo.py",
+      "payload": "glove_offline/mp4_stereo.py.gve",
+      "source_sha256": "d2d0e26b3f5476536afe82a3dd15b6b3163e20b9ed6fe5bce5cf37aa3c4050f6",
+      "sha256": "cd3c30559ed92eb3a6fbbd3da6615c42dbb377932f9b7bbce0d1075b4624cb2e",
+      "payload_sha256": "609cff8bf49e52f1f04c4ca7eb65fdacae75a5beb7c11bf44da19879651633d0"
+    },
+    {
+      "path": "glove_offline/new_recording.py",
+      "payload": "glove_offline/new_recording.py.gve",
+      "source_sha256": "8e36aa7f941165662e1f6b922de344a18649414c787092138488108dbbed6d89",
+      "sha256": "c75886118c8c26974bd2418073826aa3d8da2831d4e8992f6daf953c812aa3da",
+      "payload_sha256": "8a5f665f33a6971eab80f9c76b5ffbc507bb78792d77af81814338ba7950f940"
+    },
+    {
+      "path": "glove_offline/parallel_render.py",
+      "payload": "glove_offline/parallel_render.py.gve",
+      "source_sha256": "3e1908963ef64d34e3643b6d2a3d5844d5af5bf89a77d1109331e231f12c9c5a",
+      "sha256": "b66bdc12729bbfd06860f00488c842f12a7f432639f50f073758b4b417b54eef",
+      "payload_sha256": "b4bafcae12478fae8ec828e9afadff5272d016a05077fbe72e07f360bc35c15c"
+    },
+    {
+      "path": "glove_offline/playback_clock.py",
+      "payload": "glove_offline/playback_clock.py.gve",
+      "source_sha256": "ede06e5bcc64d177793817ad9d01aa22c91e39800da1911c41ee9f3ae19b67ee",
+      "sha256": "e546dffcd586b14c9a77bac03e72df737740feabbe0134e9fa5720f549bec82d",
+      "payload_sha256": "28ddf836d87a5c1a29b28cbe7f7d95f3aa21f06a9fa519117cb197a717e8aedb"
+    },
+    {
+      "path": "glove_offline/qt_runtime.py",
+      "payload": "glove_offline/qt_runtime.py.gve",
+      "source_sha256": "80ded0e9242d8e0572144ea1e66c0793c2bcbb3311b1d1145749d84c0c8e1739",
+      "sha256": "ec657553031682ebfd8c32d720a8479fe15a1d5207364f827187d8bb8fb3d7e5",
+      "payload_sha256": "352e317c0f1b3f20ab9a2ace2708bac986e092a23b83bf92c46753129f064c29"
+    },
+    {
+      "path": "glove_offline/render_control.py",
+      "payload": "glove_offline/render_control.py.gve",
+      "source_sha256": "ec609b72f5d76a9b8623f0d927305873138004d8e8c07015b68c84c6841e54fc",
+      "sha256": "74a7aea0c6abceb0aa5be64d41a477201a08da11685cc70a883b83a9b82f7499",
+      "payload_sha256": "ad1d017e92847d39e20113f60d575b7fe3e995080b47288e150efe01a4ddd501"
+    },
+    {
+      "path": "glove_offline/slam_preview.py",
+      "payload": "glove_offline/slam_preview.py.gve",
+      "source_sha256": "a5a3211c6cc7dde51fa0b0bc885866cc4d82772d244d3ee6be2dbdc1a7b31d4c",
+      "sha256": "2973e147e4dc547410f880e6dfb8079b943261849f77a58315ec0b9a312158ad",
+      "payload_sha256": "7cb3d21a639a58f2281873080e23c4c95d0503ab104822e75c744366539bfa0f"
+    },
+    {
+      "path": "glove_offline/solve.py",
+      "payload": "glove_offline/solve.py.gve",
+      "source_sha256": "7c9ebab2650c8dc67309d30caa95051f8a66e45525fea34e4b7711495060a973",
+      "sha256": "e0e47913dbf6e9a04bf3fe0213267ef7f15b286b6784a7c311e27a19d594cf3f",
+      "payload_sha256": "7d89a61b68cc8c449f2004a23780eb9192229ca7c0335f709688120994c6f587"
+    },
+    {
+      "path": "glove_offline/viewer.py",
+      "payload": "glove_offline/viewer.py.gve",
+      "source_sha256": "6b9ff70defeae2a041bc19e85942a064c6df730a03fa46a9491fa73c44d751ac",
+      "sha256": "2d2642b80ad7d1f48175b4993601bd5e3613d03f743a5564e4e2eafe4d6cfa0c",
+      "payload_sha256": "be35004d9ddaa9f9fa1a8e54b9bec0ead88256835e46a080623fe0b8775e7fa7"
+    },
+    {
+      "path": "glove_offline/viewer_cli.py",
+      "payload": "glove_offline/viewer_cli.py.gve",
+      "source_sha256": "1d46bf359bda82d5f0637ba6ea7827bd859997b3119e03c8b64b4de4731d1f00",
+      "sha256": "2a02d16ff988e9053ec305c3671868d8044b99d10db885b2540937e6a0728e3f",
+      "payload_sha256": "a1e95dc818157ec65a1833f35b6a7f5ada9b94e6d23c20451de79b5c2c430595"
+    },
+    {
+      "path": "sightac_sdk/api/__init__.py",
+      "payload": "sightac_sdk/api/__init__.py.gve",
+      "source_sha256": "39177b9ea221d0805ae02ecb068c119855debecf715ebfbe2348c2a309252bcd",
+      "sha256": "25baad200c11a8f3e58596fe2a27c88a234b2fe3ddb5213fbdc5d17145703071",
+      "payload_sha256": "f79ae0b9a24960e05e1c00482ea6f7ae3c8db0fa39b5ed32c5f021684fe81d07"
+    },
+    {
+      "path": "sightac_sdk/api/algorithm/__init__.py",
+      "payload": "sightac_sdk/api/algorithm/__init__.py.gve",
+      "source_sha256": "f3ace827c29a9659b9df6531680f12f2529d969951ea9f6a32312edf0237f2f0",
+      "sha256": "6139b9a099fb6bb6faf56180b4a6a840e7d7a6bf0837d17384c590ef00099589",
+      "payload_sha256": "da1713e03dc96404e3f20b250010f14c6ce2e1b02e90f041774c1feacff0d101"
+    },
+    {
+      "path": "sightac_sdk/api/algorithm/sensor_function.py",
+      "payload": "sightac_sdk/api/algorithm/sensor_function.py.gve",
+      "source_sha256": "10a5bea9ac6f134c34c8dc1e26a3493f54bac64d099acec4dc31678416798a53",
+      "sha256": "e72a40d6fe78bb1420f422ec18aa91f3c999859f17788e23f756c1d72ff90321",
+      "payload_sha256": "c7bd1b46554b7c2004a9a26b4396ee450356df3a7e53b3fd957abe271a794330"
+    },
+    {
+      "path": "sightac_sdk/api/algorithm/sensor_gripper.py",
+      "payload": "sightac_sdk/api/algorithm/sensor_gripper.py.gve",
+      "source_sha256": "e2a91c19290bfc74875e6868f7739a1326ac26e63c88c6589dfb0db815e5e080",
+      "sha256": "39161c29727b09de801f160f570266d060c47a10929aa28d3011bdf4033e37c9",
+      "payload_sha256": "e32a335ff1a948a749f22045ed4f88fd5d657cf8e1c75493d9ba17db54261dc7"
+    },
+    {
+      "path": "sightac_sdk/api/algorithm/sensor_hand.py",
+      "payload": "sightac_sdk/api/algorithm/sensor_hand.py.gve",
+      "source_sha256": "b686f6653c249faa80aa0ec5c487f695baed9e59c60e3ccd15f826f061ecac65",
+      "sha256": "de38d2494e4097e95007fd704952d4ac1af75b5dd9a725c9d6f040e1e4cd9344",
+      "payload_sha256": "a6350b124e7968db3f71c1f7349b3afb0c2180071ebf3805d824e8d739dd4666"
+    },
+    {
+      "path": "sightac_sdk/api/algorithm/touch_sensor.py",
+      "payload": "sightac_sdk/api/algorithm/touch_sensor.py.gve",
+      "source_sha256": "5170a1375d8b362329d6508be8fb22735f44b78b7e1a0784d06322d68502046a",
+      "sha256": "f9625356b7dd38d9e9bf4e15697224c2e2205a95a596df610b9ca7bb4850d41b",
+      "payload_sha256": "6b74bd4e2f0d3c93235e6ccb5e48f37321cf5b63fd7a0483a98cda387fcb30c2"
+    },
+    {
+      "path": "sightac_sdk/api/hardware/xu_camera.py",
+      "payload": "sightac_sdk/api/hardware/xu_camera.py.gve",
+      "source_sha256": "944ab355e44bc994082a1b1391b35657d573c7e199ab5c243cdec7c4ce7068f1",
+      "sha256": "5a86ab681a33826a94285c8c7b87f6aefc313320d7e5dbd0db339bbf227124cb",
+      "payload_sha256": "19b025fc50b9609b2e72c3aa318c04c968449491e9d4ef1cc5a44a49adf465f2"
+    },
+    {
+      "path": "sightac_sdk/api/interfaces/__init__.py",
+      "payload": "sightac_sdk/api/interfaces/__init__.py.gve",
+      "source_sha256": "653aab01c70adefc0c59cbb9ab4604adbdde2adde8daf3bbce43c0a6078b11a4",
+      "sha256": "94b0b055207eab010cde21322a718d78c65c092ca6d3243b599a71bdb1e121e5",
+      "payload_sha256": "3c034852dc91847d5250d56d4a059e815124d10ff38161cc88622caabb1cf6c8"
+    },
+    {
+      "path": "sightac_sdk/api/interfaces/function.py",
+      "payload": "sightac_sdk/api/interfaces/function.py.gve",
+      "source_sha256": "aad97522576af31069a9b44529166025678a10f1ce94440a267cb25b53e15137",
+      "sha256": "9d8b254fcb683f52426972d6604cabfd4b040fbd0d225786466b49e9e36b53c3",
+      "payload_sha256": "84f2876b723b2f90c9e007c4a9256c810c332003920185c38354318f8ab0c476"
+    },
+    {
+      "path": "sightac_sdk/api/interfaces/gripper.py",
+      "payload": "sightac_sdk/api/interfaces/gripper.py.gve",
+      "source_sha256": "1bda91cefbbd0df2bbabfd2a0d1dae61d084cc1c6b478caf207624194d0ed35a",
+      "sha256": "a8a725bb797ea7e3b2c22e2c92986f1e2c955fe28eb381d88d61edfc085ed0fe",
+      "payload_sha256": "36e2e4ce61464247ee1017a2bed9bd2f6099a815093130b92333febb44130249"
+    },
+    {
+      "path": "sightac_sdk/api/interfaces/hand.py",
+      "payload": "sightac_sdk/api/interfaces/hand.py.gve",
+      "source_sha256": "f1c11529f9e556212b3958cdaadaa9f05e69be2691301f5e8ab9f42f8e8c8c4b",
+      "sha256": "15513762347a43bc83174cfa68e519dc40324056c21992e7936207096dc79dbe",
+      "payload_sha256": "a4d08bd68f289919ea88642f40387669985a7ef78d8ef7f4f7e803c5acd6e2c8"
+    },
+    {
+      "path": "sightac_sdk/api/interfaces/touch.py",
+      "payload": "sightac_sdk/api/interfaces/touch.py.gve",
+      "source_sha256": "3f735573cb2457a4245373ea23eb533b77e550a9e7718f7a8458685f96cf135a",
+      "sha256": "8320f2b59ff8993e9d1a28dad6c4bbfedf387681bae528b8edb2b19a68a0c944",
+      "payload_sha256": "dec7045e875fd521541b91ccf4beacb410f55028229e646d0a2bad5abd87d532"
+    },
+    {
+      "path": "sightac_sdk/api/platform_utils.py",
+      "payload": "sightac_sdk/api/platform_utils.py.gve",
+      "source_sha256": "a24f5798ed9cc339b595f9c3198223eade7f8021780dcc984cc280192fa3d6fa",
+      "sha256": "4b9545d3c5833de83a0910727ff45ebcb8a246e5c290f93c807d1d043ce97072",
+      "payload_sha256": "19053cf61317d7ae1b21ec53a83b73556f0e607ec1c0078cd26ae43ba610e793"
+    }
+  ],
+  "runtime_sha256": "df1300d717931eabf1a0819b35e233e38b0e765c5659988e5487c2bf393db0c8",
+  "imports": [
+    "__future__",
+    "adc_baseline",
+    "algorithm.calibration_profiles",
+    "algorithm.calibration_session",
+    "algorithm.force_fit",
+    "algorithm.glove_21_live_lite",
+    "algorithm.hand",
+    "algorithm.hand.safety",
+    "algorithm.hand_model",
+    "algorithm.imu_calibrate_cli",
+    "algorithm.lite.calibration",
+    "algorithm.lite.fist_preset",
+    "algorithm.lite.fist_target",
+    "algorithm.lite.gesture_retarget",
+    "algorithm.lite.hand",
+    "algorithm.lite.hinge_contact",
+    "algorithm.lite.pose_progress",
+    "algorithm.lite.root_limits",
+    "algorithm.lite.rotations",
+    "algorithm.lite.sensor_motion_refit",
+    "algorithm.runtime_backend",
+    "algorithm.solver",
+    "algorithm.utils",
+    "argparse",
+    "calibration",
+    "calibration.provision_flow",
+    "camera_timeline",
+    "collections",
+    "collections.abc",
+    "common",
+    "common.calibration_limits",
+    "common.calibration_root",
+    "common.calibration_validation",
+    "common.calibration_workflow",
+    "common.datamodels",
+    "common.enums",
+    "common.errors",
+    "common.frame_pacing",
+    "common.hand_side",
+    "common.imu",
+    "common.latency",
+    "common.latency_probe",
+    "common.link_quality",
+    "common.paths",
+    "common.rate",
+    "common.resources",
+    "common.ring_buffer",
+    "common.types",
+    "common.usb_cdc",
+    "common.version",
+    "concurrent.futures",
+    "contextlib",
+    "copy",
+    "csv",
+    "ctypes",
+    "cv2",
+    "dataclasses",
+    "datetime",
+    "enum",
+    "fcntl",
+    "glob",
+    "glove_io",
+    "glove_io.bluetooth_dongle",
+    "glove_io.device_registry",
+    "glove_io.devices",
+    "glove_io.force_model",
+    "glove_io.layout",
+    "glove_io.parameter_block",
+    "glove_io.protocol",
+    "glove_io.recording",
+    "glove_io.replay",
+    "glove_io.session",
+    "glove_io.single_recording",
+    "glove_io.streams",
+    "glove_io.usb_protocol",
+    "gui.live_3d",
+    "gui.live_3d_bimanual",
+    "gui.rendering",
+    "gui.rendering.replay",
+    "gui.rendering.tactile",
+    "gui.rendering.tactile_overlay",
+    "hand_mesh",
+    "hashlib",
+    "importlib",
+    "importlib.util",
+    "json",
+    "loguru",
+    "manotorch.manolayer",
+    "math",
+    "numbers",
+    "numpy",
+    "open3d",
+    "os",
+    "parallel_render",
+    "pathlib",
+    "pickle",
+    "platform",
+    "polars",
+    "polyscope",
+    "pyarrow",
+    "pyarrow.parquet",
+    "pydantic",
+    "qt_runtime",
+    "queue",
+    "re",
+    "render_control",
+    "scipy.spatial.transform",
+    "sdk",
+    "sdk.admin",
+    "sdk.bimanual",
+    "sdk.calibration",
+    "sdk.facade",
+    "sdk.force",
+    "sdk.force_codec",
+    "sdk.glove",
+    "sdk.hand",
+    "sdk.mag",
+    "sdk.pressure_fit",
+    "sdk.recording",
+    "sdk.session",
+    "sdk.solver",
+    "sdk.transport",
+    "sdk.types",
+    "sdk.user",
+    "serial",
+    "serial.tools",
+    "serial.tools.list_ports",
+    "shutil",
+    "slam_preview",
+    "stat",
+    "struct",
+    "subprocess",
+    "sys",
+    "sysconfig",
+    "tempfile",
+    "threading",
+    "time",
+    "torch",
+    "torch.nn",
+    "tqdm",
+    "types",
+    "typing",
+    "uuid",
+    "viewer",
+    "viewer_cli",
+    "viewer_qt",
+    "warnings",
+    "zlib"
+  ]
+}
